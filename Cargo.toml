@@ -1,5 +1,5 @@
 [package]
-name = "wav_test_rs"
+name = "rusty_scream"
 version = "0.1.0"
 edition = "2024"
 
